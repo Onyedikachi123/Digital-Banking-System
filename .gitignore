@@ -1,0 +1,14 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Maven/Gradle and compiled output
+target/
+build/
+.gradle/
+out/
+*.class
+
+# IDE metadata
+.idea/
+*.iml
